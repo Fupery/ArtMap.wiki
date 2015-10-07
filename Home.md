@@ -17,7 +17,7 @@ Place an easel by right-clicking on the ground. Once you mount your canvas on th
 
 To paint, click the canvas with different dyes. You can also click with a paint bucket to fill in an area.
 
-Press shift to dismount, then left-click to save and retrieve your artwork. You can also delete artworks, or view other players' work with commands. Use **/artmap help** in-game for more information.
+Press shift to dismount, then left-click to save and retrieve your artwork. You can use commands to delete artworks or view other players' work. Use **/artmap help** in-game for more information.
 
 #### And _That's it,_ you're now an ArtMap master. Happy painting!
 ***
