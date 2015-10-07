@@ -3,8 +3,12 @@
 ArtMap allows players to create and share unique artworks in-game. To get started, you'll need to craft an **Easel** and **Canvas**. You can also craft **Paint Buckets** with different coloured dyes.
 
 ***
-
-![Easel](http://puu.sh/kBGh5/ae90dfe937.png) ![Canvas](http://puu.sh/kBGfu/56f8c5400a.png) ![PaintBucket](http://puu.sh/kBGeT/a67ffe035e.png)
+#### Easel
+![Easel](http://puu.sh/kBGh5/ae90dfe937.png) 
+#### Canvas
+![Canvas](http://puu.sh/kBGfu/56f8c5400a.png) 
+#### PaintBucket
+![PaintBucket](http://puu.sh/kBGeT/a67ffe035e.png)
 ***
 
 
