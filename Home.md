@@ -13,11 +13,11 @@ ArtMap allows players to create and share unique artworks in-game. To get starte
 
 
 ## Walkthrough
-Place an easel by right-clicking on the ground. Once you mount your canvas on the easel, you can right-click to ride the easel and begin painting.
+Place an Easel by right-clicking on the ground. Once you mount your Canvas on the Easel, you can right-click to ride the Easel and begin painting.
 
-To paint, click the canvas with different dyes. You can also click with a paint bucket to fill in an area.
+To paint, click the Canvas with different dyes. You can also click with a Paint Bucket to fill in an area.
 
-Press shift to dismount, then left-click to save and retrieve your artwork. You can use commands to delete artworks or view other players' work. Use **/artmap help** in-game for more information.
+Press shift to dismount, then left-click the Easel to save and retrieve your artwork. You can use commands to delete artworks or view other players' work. Use **/artmap help** in-game for more information.
 
 #### And _That's it,_ you're now an ArtMap master. Happy painting!
 ***
