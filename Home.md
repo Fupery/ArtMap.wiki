@@ -1,18 +1,6 @@
 
 # Welcome to ArtMap!
-ArtMap allows players to create and share unique artworks in-game. To get started, you'll need to craft an **Easel** and **Canvas**. You can also craft **Paint Buckets** with different coloured dyes.
-
-## Recipes
-#### Easel
-![Easel](http://puu.sh/kBGh5/ae90dfe937.png) 
-#### Canvas
-![Canvas](http://puu.sh/kBGfu/56f8c5400a.png) 
-#### Carbon Paper
-![Carbon Paper] (http://puu.sh/kIvdd/2bb8b2824d.png)
-#### PaintBucket
-![PaintBucket](http://puu.sh/kBGeT/a67ffe035e.png)
-***
-
+ArtMap allows players to create and share unique artworks in-game. To get started, you'll need to craft an **Easel** and **Canvas**. You can also craft **Paint Buckets** with different coloured dyes. All the recipes you will need are [here](https://github.com/Fupery/ArtMap/wiki/Recipes).
 
 ## Walkthrough
 Place an Easel by right-clicking on the ground. Once you mount your Canvas on the Easel, you can right-click to ride the Easel and begin painting.
