@@ -4,11 +4,11 @@
 
 ***
 
-* **/artmap save <title>** - Saves your work. Title must be between 3 and 16 characters, and contain only letters, numbers, or underscores.
+* **/artmap save \<title\>** - Saves your work. Title must be between 3 and 16 characters, and contain only letters, numbers, or underscores.
 
 ***
 
-* **/artmap delete <title>** - Deletes your artwork. All copies of this artwork will also be deleted.
+* **/artmap delete \<title\>** - Deletes your artwork. All copies of this artwork will also be deleted.
 
 ***
 
@@ -16,6 +16,6 @@
 
 ***
 
-* **/artmap preview <title>** - Preview an artwork.
+* **/artmap preview \<title\>** - Preview an artwork.
 
 ***
