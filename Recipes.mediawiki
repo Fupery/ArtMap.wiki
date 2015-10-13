@@ -1,0 +1,24 @@
+='''ArtMap Recipes'''=
+
+{| class="wikitable"
+! style="font-weight: bold;" | Easel
+! style="font-weight: bold;" | Canvas
+|-
+| [[http://puu.sh/kBGh5/ae90dfe937.png]]
+| [[http://puu.sh/kBGfu/56f8c5400a.png]]
+|-
+| style="height:100px; width:100px; text-align:center;" | Place by right-clicking on the ground. 
+| Place on an easel to paint!
+|}
+{| class="wikitable"
+! style="font-weight: bold;" | Carbon Paper
+! style="font-weight: bold;" | PaintBucket
+|-
+| [[http://puu.sh/kIvdd/2bb8b2824d.png]]
+| [[http://puu.sh/kBGeT/a67ffe035e.png]]
+|-
+| Craft together with one of your <br> artworks to create an editable <br> copy. Place on an easel to edit.
+| Can be crafted with any ArtMap dye. <br>
+Left-Click on the canvas while <br>
+painting to fill an area.
+|}
