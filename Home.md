@@ -7,6 +7,8 @@ ArtMap allows players to create and share unique artworks in-game. To get starte
 ![Easel](http://puu.sh/kBGh5/ae90dfe937.png) 
 #### Canvas
 ![Canvas](http://puu.sh/kBGfu/56f8c5400a.png) 
+#### Carbon Paper
+![Carbon Paper] (http://puu.sh/kIvdd/2bb8b2824d.png)
 #### PaintBucket
 ![PaintBucket](http://puu.sh/kBGeT/a67ffe035e.png)
 ***
