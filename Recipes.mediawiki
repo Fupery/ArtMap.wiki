@@ -4,8 +4,8 @@
 ! style="font-weight: bold;" | Easel
 ! style="font-weight: bold;" | Canvas
 |-
-| [[http://puu.sh/kBGh5/ae90dfe937.png]]
-| [[http://puu.sh/kBGfu/56f8c5400a.png]]
+| [[https://i.imgur.com/YMoSjIS.png]]
+| [[https://i.imgur.com/s51SX8y.png]]
 |-
 | style="height:100px; width:100px; text-align:center;" | Place by right-clicking on the ground. 
 | Place on an easel to paint!
@@ -14,8 +14,8 @@
 ! style="font-weight: bold;" | Carbon Paper
 ! style="font-weight: bold;" | PaintBucket
 |-
-| [[http://puu.sh/kIvdd/2bb8b2824d.png]]
-| [[http://puu.sh/kBGeT/a67ffe035e.png]]
+| [[https://i.imgur.com/X9FfHwD.png]]
+| [[https://i.imgur.com/1ldqwDU.gif]]
 |-
 | Craft together with one of your <br> artworks to create an editable <br> copy. Place on an easel to edit.
 | Can be crafted with any ArtMap dye. <br>
