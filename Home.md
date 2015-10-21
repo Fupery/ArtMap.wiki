@@ -1,5 +1,5 @@
 ![ArtMap](http://puu.sh/kRWAF/2c81256338.jpg)
-# Welcome to the ArtMap wiki!
+## Welcome to the ArtMap wiki!
 ArtMap allows players to create and share unique artworks in-game. To get started, you'll need to craft an **Easel** and **Canvas**. You can also craft **Paint Buckets** with different coloured dyes. All the recipes you will need are [here](https://github.com/Fupery/ArtMap/wiki/Recipes).
 
 ## Walkthrough
