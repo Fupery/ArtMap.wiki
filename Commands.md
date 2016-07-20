@@ -1,6 +1,6 @@
 #ArtMap Commands
 
-* **/artmap help** - Displays a help message.
+* **/artmap** - Displays the help menu.
 
 ***
 
@@ -9,10 +9,6 @@
 ***
 
 * **/artmap delete \<title\>** - Deletes your artwork. All copies of this artwork will also be deleted.
-
-***
-
-* **/artmap list [playername|all] [pg]** - Lists artworks by the player provided, or lists all artworks if **all** is given. You can click on artworks in the list to preview.
 
 ***
 
