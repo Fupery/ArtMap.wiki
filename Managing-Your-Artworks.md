@@ -1,7 +1,7 @@
 ## Saving
 You can save any artwork by using **/artmap save <title>**. You can view artworks created by any player by opening the **/artmap** menu, clicking "View Artworks", and selecting the player you want to view. Even if you lose all copies of your artwork, it can still be retrieved by players with artmap.admin privileges through this menu.
 
-## Editing
+## Copying
 To create copies of an artwork, combine it in the crafting table with one or more empty map(s). Note that you can only create copies of your own artworks.
 
 ## Editing
