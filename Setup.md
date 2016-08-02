@@ -7,4 +7,4 @@ ArtMap has two permission nodes:
 * artmap.admin - Allows players the use of administrative commands, and to delete any artwork.
 
 ## Configuration
-You can disable the swear filter using the 'swearFilter' tag. Currently the only supported languages are [English] - if you are able to provide a translation, please shoot me a message at Fupery1@gmail.com.
+You can disable the swear filter using the 'swearFilter' tag. Currently the only supported languages are [English] - if you are able to provide a translation, please send a message to Fupery1@gmail.com.
