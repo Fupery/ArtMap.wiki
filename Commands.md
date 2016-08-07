@@ -15,3 +15,7 @@
 * **/artmap preview \<title\>** - Preview an artwork.
 
 ***
+
+##Admin-only Commands
+
+* **/artmap reload** - Reload config
