@@ -1,4 +1,4 @@
-#ArtMap Commands
+# ArtMap Commands
 
 * **/artmap** - Displays the help menu.
 
@@ -16,6 +16,6 @@
 
 ***
 
-##Admin-only Commands
+## Admin-only Commands
 
 * **/artmap reload** - Reload config
