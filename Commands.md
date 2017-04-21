@@ -16,6 +16,6 @@
 
 ***
 
-## Admin-only Commands
+# Admin-only Commands
 
 * **/artmap reload** - Reload config
